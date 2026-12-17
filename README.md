@@ -1,2 +1,2 @@
-# CAU_The-world-of-AI
-중앙대학교 인공지능의 세계 수업 과제
+# PortGen
+PortGen : Maximum Sharpe Ratio 기반 AI 투자 포트폴리오 분석 &amp; 리밸런싱 조언 생성기
